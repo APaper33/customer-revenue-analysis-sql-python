@@ -1,0 +1,10 @@
+order_id,product,category,quantity,unit_price
+O1001,Laptop,Electronics,1,1200
+O1001,Mouse,Accessories,2,25
+O1002,Monitor,Electronics,1,800
+O1003,Desk,Office,1,450
+O1003,Office Chair,Office,1,300
+O1004,Keyboard,Accessories,1,100
+O1005,Laptop,Electronics,1,1200
+O1006,Headphones,Accessories,2,150
+O1007,Bookshelf,Office,1,250
