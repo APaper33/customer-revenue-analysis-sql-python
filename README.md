@@ -43,7 +43,7 @@ README.md
 - Git & GitHub
 
 ## Database Schema
-The databse is created in SQLite using schema.sql
+The databse is created in SQLite using schema.sql.
 
 ## SQL Analysis 
 ### Total Revenue per Customer
