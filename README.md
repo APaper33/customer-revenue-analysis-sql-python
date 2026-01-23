@@ -73,8 +73,9 @@ Two bar charts are generated using matplotlib:
 
 These visualizations help quickly compare market performance.
 
-Example output:
+## Example output:
 ![Revenue per Country](output/revenue_per_country.png)
+
 ![Average Order Value per Country](output/aov_per_country.png)
 
 
