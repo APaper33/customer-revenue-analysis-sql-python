@@ -1,4 +1,4 @@
-# Customer Revenue Analysis (SQL + Python)
+# E-Commerce Revenue & Customer Analysis (SQL + Python)
 
 ## Project Overview
 This project analyzes customer purchase data to calculate key revenue metrics using SQL and visualize results with Python.
